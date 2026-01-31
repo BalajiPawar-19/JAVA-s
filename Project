@@ -1,0 +1,21 @@
+#Define The Menu Of The Hotel
+menu = {
+    'Pizza': 100,
+    'Coffee': 40,
+    'Burger': 120,
+    'pasta': 180,
+}
+
+print("Welcome to our Pytho coffee!")
+print("Here Is Our Pytho Menu:-")
+print("Pizza = Rs.100\nCoffee = Rs.40\nBurger = Rs.120\nPasta = Rs.180")
+print("Please Place Your Order")
+
+order_total = 0
+
+item_1 = input("Enetr Your iteam")
+if iteam_1 in menu:
+    order_total += menu[item_1]
+    print(f"{iteam_1} added to your order. Current total: Rs.{order_total}")
+else:   
+    print(f"Sorry, we don't have {iteam_1} on the menu.")
